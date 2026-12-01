@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fritz Poka · AI Engineer</title>
+<meta name="description" content="Fritz Poka builds AI-powered software, from model experimentation to deployed applications: LLM applications, computer vision, and full-stack engineering.">
+<meta property="og:title" content="Fritz Poka · AI Engineer">
+<meta property="og:description" content="LLM applications, computer vision, and full-stack engineering. Authorized to work in the United States.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2317191b'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%231d6a50'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Fritz Poka","jobTitle":"AI Engineer","sameAs":["https://github.com/fpoka"]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">fritz<span>.</span>poka</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#projects">Projects</a>
+      <a href="#experience" class="hide-sm">Experience</a>
+      <a href="#publication" class="hide-sm">Publication</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <h1 id="hero-title">Fritz Poka</h1>
+          <p class="role"><b>AI Engineer</b> — LLM Applications · Computer Vision · Full-Stack Engineering</p>
+        </div>
+        <div>
+          <p class="lede">I build software powered by machine learning and large language models. My background spans computer-vision research, active learning, and full-stack application development.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#projects">View projects</a>
+            <a class="btn btn-ghost" href="https://github.com/fpoka" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              GitHub
+            </a>
+            <a class="btn btn-ghost" href="#contact">Contact</a>
+          </div>
+        </div>
+      </div>
+      <div class="meta">
+        <span class="label">Maryland, USA</span>
+        <span class="label">Authorized to work in the United States</span>
+      </div>
+
+      <div class="pipeline" aria-label="How I work, from model to product">
+        <ol>
+          <li class="on"><div class="n">01</div><div class="t">Understand the model</div><div class="d">Detection, retrieval, and LLM behavior on real data.</div></li>
+          <li class="on"><div class="n">02</div><div class="t">Run the experiment</div><div class="d">Baselines, shared conditions, stated hardware.</div></li>
+          <li class="on"><div class="n">03</div><div class="t">Evaluate honestly</div><div class="d">Reviewed question sets, failure cases, limits.</div></li>
+          <li class="on"><div class="n">04</div><div class="t">Ship the system</div><div class="d">APIs, interfaces, CI/CD, and cloud deployment.</div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" aria-labelledby="projects-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="label">Selected work</span>
+        <div>
+          <h2 id="projects-title">Three case studies</h2>
+          <p>Each project follows the same structure — problem, contribution, architecture, decisions, evaluation, and limitations — and is labelled with its real status.</p>
+        </div>
+      </div>
+
+      <div class="projects">
+        <a class="project flagship" href="projects/paper-assistant.html">
+          <div style="display:flex;flex-direction:column;gap:1rem;height:100%">
+            <div class="top"><span class="label">01 · Flagship · LLM application</span><span class="status active">In active development</span></div>
+            <h3>Paper Assistant</h3>
+            <p>A research-paper assistant that answers questions using retrieved passages from selected papers, with an emphasis on traceable answers and measurable quality.</p>
+            <div class="stack mono"><span>FAISS</span><span>Ollama</span><span>RAGAS</span><span>Python</span></div>
+            <span class="more">Read the case study <span class="arrow" aria-hidden="true">→</span></span>
+          </div>
+          <div class="diagram" aria-hidden="true">
+            <svg viewBox="0 0 520 250" font-family="JetBrains Mono, monospace" font-size="11">
+              <defs><marker id="a1" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#17191b"/></marker></defs>
+              <g fill="none" stroke="#17191b" stroke-width="1">
+                <rect x="10" y="20" width="100" height="40" rx="3" fill="#fbfaf7"/>
+                <rect x="140" y="20" width="100" height="40" rx="3" fill="#fbfaf7"/>
+                <rect x="270" y="20" width="100" height="40" rx="3" fill="#fbfaf7"/>
+                <rect x="400" y="20" width="110" height="40" rx="3" fill="#dfeae4" stroke="#1d6a50"/>
+                <rect x="10" y="120" width="100" height="40" rx="3" fill="#fbfaf7"/>
+                <rect x="140" y="120" width="100" height="40" rx="3" fill="#fbfaf7"/>
+                <rect x="270" y="120" width="100" height="40" rx="3" fill="#fbfaf7"/>
+                <rect x="400" y="120" width="110" height="40" rx="3" fill="#17191b"/>
+                <rect x="400" y="195" width="110" height="40" rx="3" fill="#fbfaf7" stroke-dasharray="4 3"/>
+                <path d="M110 40H138M240 40H268M370 40H398" marker-end="url(#a1)"/>
+                <path d="M110 140H138M240 140H268M370 140H398" marker-end="url(#a1)"/>
+                <path d="M455 60V90H190V118" marker-end="url(#a1)"/>
+                <path d="M455 160V193" marker-end="url(#a1)"/>
+              </g>
+              <g fill="#17191b" text-anchor="middle">
+                <text x="60" y="44">Papers</text><text x="190" y="44">Extract</text><text x="320" y="44">Chunk+embed</text><text x="455" y="44" fill="#1d6a50">FAISS index</text>
+                <text x="60" y="144">Question</text><text x="190" y="144">Retrieve</text><text x="320" y="144">LLM (Ollama)</text><text x="455" y="144" fill="#f5f3ee">Answer+sources</text>
+                <text x="455" y="219">RAGAS eval</text>
+              </g>
+            </svg>
+          </div>
+        </a>
+
+        <a class="project" href="projects/active-learning.html">
+          <div class="top"><span class="label">02 · ML depth · Computer vision</span><span class="status">CEA work · public experiment planned</span></div>
+          <h3>Active Learning for Object Detection</h3>
+          <p>Comparing detector quality under limited annotation budgets — building on research work at CEA with distributed GPU training integrated into the Confiance.ai Data Platform.</p>
+          <div class="stack mono"><span>Object detection</span><span>Active learning</span><span>Distributed GPU training</span></div>
+          <span class="more">Read the case study <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+
+        <a class="project" href="projects/conversational-ai.html">
+          <div class="top"><span class="label">03 · Application engineering</span><span class="status planned">Independent demo planned</span></div>
+          <h3>Conversational AI Application</h3>
+          <p>Integrating an LLM into a full-stack product: user workflow, frontend–backend–model communication, conversation state, failure handling, testing, and deployment.</p>
+          <div class="stack mono"><span>Laravel</span><span>APIs</span><span>AWS</span><span>CI/CD</span></div>
+          <span class="more">Read the case study <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" aria-labelledby="exp-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="label">Experience</span>
+        <div><h2 id="exp-title">Research to production</h2></div>
+      </div>
+      <div class="timeline">
+        <div class="job">
+          <div class="label">Industry</div>
+          <div>
+            <h3>Full-Stack Engineer · <span class="org">Cosnet</span></h3>
+            <p>Built and maintained web applications and APIs, worked on AWS infrastructure and CI/CD, and contributed to conversational AI (chatbot) development within the product.</p>
+            <div class="tags mono"><span>Laravel</span><span>REST APIs</span><span>AWS</span><span>CI/CD</span><span>Chatbots</span></div>
+          </div>
+        </div>
+        <div class="job">
+          <div class="label">Research</div>
+          <div>
+            <h3>Computer Vision Research Engineer · <span class="org">CEA, Université Paris-Saclay</span></h3>
+            <p>Worked on active learning for object detection with distributed GPU training integrated into the Confiance.ai Data Platform, and co-authored research on human–object interaction detection published at IEEE FG 2021.</p>
+            <div class="tags mono"><span>Object detection</span><span>Active learning</span><span>PyTorch</span><span>Distributed training</span></div>
+          </div>
+        </div>
+        <div class="job">
+          <div class="label">Independent</div>
+          <div>
+            <h3>LLM Application Engineering · <span class="org">Paper Assistant</span></h3>
+            <p>Ongoing retrieval-augmented research-paper assistant using FAISS, Ollama, and RAGAS, with experiments in fine-tuning and a focus on source-grounded, evaluated answers.</p>
+            <div class="tags mono"><span>FAISS</span><span>Ollama</span><span>RAGAS</span><span>Python</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="publication" class="pub" aria-labelledby="pub-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="label">Publication</span>
+        <div><h2 id="pub-title">Peer-reviewed research</h2></div>
+      </div>
+      <div class="paper">
+        <div class="label">IEEE FG 2021</div>
+        <div>
+          <h3>Detecting Human-to-Human-or-Object (H²O) Interactions with DIABOLO</h3>
+          <p class="authors">Astrid Orcesi, Romaric Audigier, <b>Fritz Poka Toukam</b>, Bertrand Luvison</p>
+          <p class="venue mono">16th IEEE International Conference on Automatic Face and Gesture Recognition (FG 2021) · pp. 1–8 · Co-authored</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://arxiv.org/abs/2201.02396" target="_blank" rel="noopener">Read on arXiv</a>
+            <a class="btn btn-ghost" href="https://doi.org/10.1109/FG52635.2021.9667005" target="_blank" rel="noopener">IEEE DOI</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="about-grid">
+        <span class="label">About</span>
+        <div class="prose">
+          <h2 id="about-title" class="sr-only" style="position:absolute;left:-9999px">About</h2>
+          <p>I'm an AI engineer who moved from France to the United States. I started in computer-vision research, where I learned to care about baselines, annotation cost, and what a metric actually measures.</p>
+          <p>I then spent time building full-stack products, where I learned that a model is only one part of a working system — the rest is interfaces, state, failure handling, and deployment.</p>
+          <p>Today I focus on applied AI: LLM applications, retrieval, and computer vision, built as software people can use and evaluated in ways others can check.</p>
+        </div>
+        <ul class="principles">
+          <li><b>Evidence over badges</b><span>Metrics come with the model, hardware, dataset, and method beside them.</span></li>
+          <li><b>Honest status</b><span>Implemented, experimental, and planned work are labelled separately.</span></li>
+          <li><b>Failure cases on display</b><span>Every system shows where it can't answer, not just where it shines.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="row">
+        <div>
+          <span class="label">Contact</span>
+          <h2 id="contact-title" style="margin-top:1rem">Hiring for applied AI?</h2>
+          <p>Open to Applied AI Engineer, Python backend, and full-stack AI roles — remote, or in the Maryland and DC area.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:fritzpoka@gmail.com">fritzpoka@gmail.com</a>
+          <a class="btn btn-ghost" href="https://github.com/fpoka" target="_blank" rel="noopener">github.com/fpoka</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap mono">
+    <span>© 2026 Fritz Poka</span>
+    <span>Built with plain HTML &amp; CSS</span>
+  </div>
+</footer>
+<script data-pplx-inline-edit>
+(function () {
+  if (window === window.top) return;
+
+  const allowedParentOrigins = ["https://www.perplexity.ai","https://perplexity.ai","https://testing.perplexity.ai","https://staging.perplexity.ai","https://*.preview.i.perplexity.ai","http://perplexity.localhost","http://localhost:1420","http://127.0.0.1:1420","http://localhost:3000","http://127.0.0.1:3000","http://localhost:5173","http://127.0.0.1:5173"];
+  const MAX_FONT_BYTES = 500 * 1024;
+  const MAX_TOTAL_FONT_BYTES = 2 * 1024 * 1024;
+  const DEFAULT_LINE_HEIGHT = 16;
+  let scrollForwarding = false;
+  let scrollRaf = 0;
+  let trustedTopOrigin = null;
+
+  // Allow entries like "https://*.preview.i.perplexity.ai" — the wildcard
+  // matches a single DNS label (no dots), so "https://*.foo" cannot stretch
+  // across multiple labels.
+  function matchesAllowedOrigin(origin) {
+    if (!origin) return false;
+    for (const entry of allowedParentOrigins) {
+      if (!entry.includes("*")) {
+        if (entry === origin) return true;
+        continue;
+      }
+      const pattern = new RegExp(
+        "^" +
+          entry.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^.]+") +
+          "$",
+      );
+      if (pattern.test(origin)) return true;
+    }
+    return false;
+  }
+
+  // Trust decision: when the sender is same-origin-visible (event.origin is a
+  // real origin like https://www.perplexity.ai) we trust event.origin directly.
+  // When event.origin is "null" (opaque broker srcdoc), we fall back to the
+  // broker's stamped `parentOrigin` to identify the top window. The fallback
+  // is claim-only — we rely on the browser's native `targetOrigin` enforcement
+  // on the response path (see postToTrustedTop) to ensure replies can't be
+  // delivered to anyone but the actual top window of that claimed origin.
+  function getTrustedParentOrigin(event) {
+    const forwardedParentOrigin =
+      typeof event.data.parentOrigin === "string" ? event.data.parentOrigin : null;
+    const parentOrigin = event.origin === "null" ? forwardedParentOrigin : event.origin;
+    return matchesAllowedOrigin(parentOrigin) ? parentOrigin : null;
+  }
+
+  // All responses go to window.top with targetOrigin = the allowlisted origin.
+  // An attacker that iframes us inside their own null-origin broker can claim
+  // any parentOrigin they like, but the browser will drop the reply whenever
+  // the real top's origin doesn't match — so the screenshot never leaves.
+  function postToTrustedTop(message) {
+    if (!trustedTopOrigin) return;
+    try {
+      window.top.postMessage(message, trustedTopOrigin);
+    } catch (_error) {}
+  }
+
+  const PICK_CAPABILITIES = ["pick"];
+  const PICK_CHAIN_LENGTH = 4;
+  const PICK_MAX_TEXT_CHARS = 120;
+  const PICK_MAX_HTML_CHARS = 300;
+
+  function truncate(value, maxChars) {
+    return value.length > maxChars ? value.slice(0, maxChars - 1) + "…" : value;
+  }
+
+  function isPickableElement(element) {
+    return (
+      element instanceof Element &&
+      element !== document.documentElement &&
+      element !== document.body
+    );
+  }
+
+  function resolvePickTarget(x, y) {
+    if (!Number.isFinite(x) || !Number.isFinite(y)) return null;
+    const element = document.elementFromPoint(x, y);
+    return isPickableElement(element) ? element.closest("svg") || element : null;
+  }
+
+  function pickLabel(element) {
+    if (element.id) return element.localName + "#" + element.id;
+    return [element.localName].concat(Array.from(element.classList).slice(0, 2)).join(".");
+  }
+
+  // Only attributes that help find the element in source. data-* values and URL
+  // query strings or fragments can carry tokens.
+  const PICK_ATTRIBUTES = new Set([
+    "id",
+    "class",
+    "name",
+    "type",
+    "role",
+    "alt",
+    "aria-label",
+    "href",
+    "src",
+  ]);
+
+  function pickAttributeValue(attribute) {
+    return attribute.name === "href" || attribute.name === "src"
+      ? attribute.value.split(/[?#]/)[0]
+      : attribute.value;
+  }
+
+  function describePickElement(element) {
+    const chain = [];
+    for (
+      let current = element;
+      isPickableElement(current) && chain.length < PICK_CHAIN_LENGTH;
+      current = current.parentElement
+    ) {
+      chain.unshift(current);
+    }
+    const attributes = Array.from(element.attributes)
+      .filter((attribute) => PICK_ATTRIBUTES.has(attribute.name))
+      .map((attribute) => ` ${attribute.name}="${pickAttributeValue(attribute).replace(/"/g, "&quot;")}"`)
+      .join("");
+    const text = (element.innerText || element.textContent || "").replace(/\s+/g, " ").trim();
+    return {
+      chain: chain.map(pickLabel),
+      html: truncate(`<${element.localName}${attributes}>`, PICK_MAX_HTML_CHARS),
+      text: text ? truncate(text, PICK_MAX_TEXT_CHARS) : undefined,
+    };
+  }
+
+  // Hover asks once per frame, and innerText on a large section forces layout,
+  // so only the rect is re-read while the pointer stays on the same element.
+  // Clicks ask for fresh details since the page may have changed the element.
+  let lastPick = null;
+
+  function describePickTarget(element, fresh) {
+    if (fresh || lastPick?.element !== element) {
+      lastPick = { element, details: describePickElement(element) };
+    }
+    const rect = element.getBoundingClientRect();
+    return {
+      rect: { x: rect.left, y: rect.top, width: rect.width, height: rect.height },
+      ...lastPick.details,
+    };
+  }
+
+  function inlineAll(original, clone) {
+    if (original.nodeType !== 1 || clone.nodeType !== 1) return;
+
+    try {
+      const computedStyle = getComputedStyle(original);
+      // cssText on a computed style is the serialized declaration in modern
+      // Chromium/Safari — a single read beats enumerating ~400 longhand
+      // properties. Firefox returns "" here, so we fall back on empty.
+      const serialized = computedStyle.cssText;
+      if (serialized) {
+        clone.style.cssText = serialized;
+      } else {
+        const parts = new Array(computedStyle.length);
+        for (let index = 0; index < computedStyle.length; index += 1) {
+          const property = computedStyle[index];
+          parts[index] = `${property}:${computedStyle.getPropertyValue(property)};`;
+        }
+        clone.style.cssText = parts.join("");
+      }
+    } catch (_error) {}
+
+    const originalChildren = original.children;
+    const clonedChildren = clone.children;
+    for (
+      let index = 0;
+      index < originalChildren.length && index < clonedChildren.length;
+      index += 1
+    ) {
+      inlineAll(originalChildren[index], clonedChildren[index]);
+    }
+  }
+
+  function extractFontUrl(srcValue) {
+    const matches = [
+      ...srcValue.matchAll(
+        /url\(["']?([^"')]+)["']?\)(?:\s*format\(["']?([^"')]+)["']?\))?/gi,
+      ),
+    ];
+    if (matches.length === 0) return null;
+    const woff2 = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff2"));
+    if (woff2) return woff2[1];
+    const woff = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff"));
+    if (woff) return woff[1];
+    return matches[0][1];
+  }
+
+  // Cache resolved font URL -> data URI across captures. Fonts on a page
+  // essentially never change, and a batch run emits multiple captures back to
+  // back — without this we'd refetch + re-base64 every time.
+  const fontDataUriCache = new Map();
+  const SRC_DECLARATION_RE = /src\s*:\s*[^;}]+/i;
+
+  async function fetchAsDataUri(url) {
+    if (fontDataUriCache.has(url)) return fontDataUriCache.get(url);
+    let dataUri = null;
+    try {
+      const response = await fetch(url, { mode: "cors", credentials: "omit" });
+      if (response.ok) {
+        const blob = await response.blob();
+        if (blob.size <= MAX_FONT_BYTES) {
+          dataUri = await new Promise((resolve) => {
+            const reader = new FileReader();
+            reader.onloadend = () =>
+              resolve(typeof reader.result === "string" ? reader.result : null);
+            reader.onerror = () => resolve(null);
+            reader.readAsDataURL(blob);
+          });
+        }
+      }
+    } catch (_error) {
+      dataUri = null;
+    }
+    fontDataUriCache.set(url, dataUri);
+    return dataUri;
+  }
+
+  function collectFontFaceRuleTexts() {
+    const rules = [];
+    for (const sheet of document.styleSheets) {
+      let cssRules;
+      try {
+        cssRules = sheet.cssRules;
+      } catch (_error) {
+        continue;
+      }
+      if (!cssRules) continue;
+      for (const rule of cssRules) {
+        const cssText = rule.cssText || "";
+        if (cssText.startsWith("@font-face")) rules.push(cssText);
+      }
+    }
+    return rules;
+  }
+
+  async function buildInlinedFontCss() {
+    const ruleTexts = collectFontFaceRuleTexts();
+    if (ruleTexts.length === 0) return null;
+
+    const resolved = ruleTexts.map((cssText) => {
+      if (!SRC_DECLARATION_RE.test(cssText)) return null;
+      const srcMatch = cssText.match(/src\s*:\s*([^;}]+)[;}]/i);
+      if (!srcMatch) return null;
+      const url = extractFontUrl(srcMatch[1]);
+      if (!url) return null;
+      try {
+        return { cssText, url: new URL(url, document.baseURI).href };
+      } catch (_error) {
+        return null;
+      }
+    });
+
+    const dataUris = await Promise.all(
+      resolved.map((entry) => (entry ? fetchAsDataUri(entry.url) : Promise.resolve(null))),
+    );
+
+    const inlined = [];
+    let totalBytes = 0;
+    for (let index = 0; index < resolved.length; index += 1) {
+      const entry = resolved[index];
+      const dataUri = dataUris[index];
+      if (!entry || !dataUri) continue;
+      const approxBytes = dataUri.length * 0.75;
+      if (totalBytes + approxBytes > MAX_TOTAL_FONT_BYTES) break;
+      totalBytes += approxBytes;
+      inlined.push(entry.cssText.replace(SRC_DECLARATION_RE, `src: url("${dataUri}")`));
+    }
+    return inlined.length > 0 ? inlined.join("\n") : null;
+  }
+
+  function stripExternal(clone) {
+    const images = clone.querySelectorAll("img");
+    for (let index = 0; index < images.length; index += 1) {
+      const src = images[index].getAttribute("src");
+      if (src && !src.startsWith("data:")) images[index].removeAttribute("src");
+    }
+
+    const elements = clone.querySelectorAll("*");
+    for (let index = 0; index < elements.length; index += 1) {
+      const style = elements[index].style.cssText;
+      if (style && style.includes("url(")) {
+        elements[index].style.cssText = style.replace(
+          /url\(["']?(?!data:)[^)"']*["']?\)/gi,
+          "none",
+        );
+      }
+    }
+  }
+
+  function emitScroll() {
+    scrollRaf = 0;
+    if (!scrollForwarding) return;
+    postToTrustedTop({
+      type: "INLINE_EDIT_SCROLL",
+      scrollX: window.scrollX,
+      scrollY: window.scrollY,
+      capabilities: PICK_CAPABILITIES,
+    });
+  }
+
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (!scrollForwarding || scrollRaf) return;
+      scrollRaf = requestAnimationFrame(emitScroll);
+    },
+    { passive: true, capture: true },
+  );
+
+  async function handleCaptureRequest(event) {
+    const requestId = event.data.requestId;
+    const scrollX = window.scrollX;
+    const scrollY = window.scrollY;
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+
+    function postResult(dataUrl) {
+      postToTrustedTop({
+        type: "INLINE_EDIT_SCREENSHOT_RESULT",
+        requestId,
+        dataUrl,
+        scrollX,
+        scrollY,
+      });
+    }
+
+    try {
+      // Wait for any pending web fonts to resolve so both inline metrics and
+      // the @font-face inlining below see the same loaded faces.
+      if (document.fonts && document.fonts.ready) {
+        try {
+          await document.fonts.ready;
+        } catch (_error) {}
+      }
+
+      const clone = document.documentElement.cloneNode(true);
+      inlineAll(document.documentElement, clone);
+
+      const removedNodes = clone.querySelectorAll("script,link[rel=\"stylesheet\"],style");
+      for (let index = 0; index < removedNodes.length; index += 1) {
+        removedNodes[index].remove();
+      }
+
+      stripExternal(clone);
+
+      // Re-embed web fonts as data-URI @font-face rules so the SVG rasterizer
+      // can resolve them — external font URLs aren't fetched during
+      // foreignObject rendering, which would otherwise force a fallback face
+      // and change text metrics.
+      const inlinedFontCss = await buildInlinedFontCss();
+      if (inlinedFontCss) {
+        const styleEl = document.createElement("style");
+        styleEl.textContent = inlinedFontCss;
+        const head = clone.querySelector("head");
+        if (head) head.appendChild(styleEl);
+        else clone.insertBefore(styleEl, clone.firstChild);
+      }
+
+      const html = new XMLSerializer().serializeToString(clone);
+      const svg =
+        `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">` +
+        '<foreignObject width="100%" height="100%">' +
+        `<div xmlns="http://www.w3.org/1999/xhtml" style="width:${width}px;height:${height}px;overflow:hidden">` +
+        `<div style="position:relative;left:-${scrollX}px;top:-${scrollY}px">` +
+        html +
+        "</div></div></foreignObject></svg>";
+      const svgUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+      const image = new Image();
+      image.onload = function () {
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        canvas.getContext("2d").drawImage(image, 0, 0);
+        postResult(canvas.toDataURL("image/png"));
+      };
+      image.onerror = function () {
+        postResult(null);
+      };
+      image.src = svgUrl;
+    } catch (_error) {
+      postResult(null);
+    }
+  }
+
+  window.addEventListener("message", function (event) {
+    if (!event.data) return;
+    // Only accept messages from the direct parent frame. Blocks sibling /
+    // unrelated-window postMessage senders that could otherwise reach us.
+    if (event.source !== window.parent) return;
+
+    const trustedParentOrigin = getTrustedParentOrigin(event);
+    if (!trustedParentOrigin) return;
+    trustedTopOrigin = trustedParentOrigin;
+
+    if (event.data.type === "INLINE_EDIT_PICK") {
+      const element = resolvePickTarget(event.data.x, event.data.y);
+      postToTrustedTop({
+        type: "INLINE_EDIT_PICK_RESULT",
+        seq: event.data.seq,
+        target: element ? describePickTarget(element, event.data.fresh === true) : null,
+      });
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_START") {
+      scrollForwarding = true;
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_STOP") {
+      scrollForwarding = false;
+      if (scrollRaf) cancelAnimationFrame(scrollRaf);
+      scrollRaf = 0;
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_BY") {
+      const { deltaX, deltaY, deltaMode } = event.data;
+      if (!scrollForwarding || !Number.isFinite(deltaX) || !Number.isFinite(deltaY)) return;
+      if (deltaMode !== 0 && deltaMode !== 1 && deltaMode !== 2) return;
+      const lineHeight =
+        parseFloat(getComputedStyle(document.documentElement).lineHeight) || DEFAULT_LINE_HEIGHT;
+      const scaleX = deltaMode === 1 ? lineHeight : deltaMode === 2 ? window.innerWidth : 1;
+      const scaleY = deltaMode === 1 ? lineHeight : deltaMode === 2 ? window.innerHeight : 1;
+      // The selection overlay receives the wheel event instead of this iframe.
+      // Instant scrolling preserves trackpad deltas even on smooth-scroll sites.
+      window.scrollBy({ left: deltaX * scaleX, top: deltaY * scaleY, behavior: "instant" });
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type !== "INLINE_EDIT_CAPTURE_REQUEST") return;
+
+    handleCaptureRequest(event);
+  });
+})();
+
+
+</script></body>
+</html>
